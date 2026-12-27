@@ -6,7 +6,7 @@
 
 I enjoy building the pieces people interact with and understanding the systems behind them.
 
-[Portfolio](https://harisaikaranam.page) · [Résumé](https://harisaikaranam.page/resume) · [LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [Lab notes](https://harisaikaranam.page/blog)
+[Portfolio](https://harisaikaranam.page/) · [LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [CodeChef](https://www.codechef.com/users/leodavinci) · [LeetCode](https://leetcode.com/u/harisaikaranam/)
 
 [Selected projects](#selected-projects) · [Engineering toolkit](#engineering-toolkit) · [Research & problem-solving](#research--problem-solving)
 
@@ -101,7 +101,7 @@ Research notebooks exploring retrieval and multimodal vision transformers. The r
 
 - **IIT BHU Gen AI Hackathon:** Second place for a knowledge-graph chatbot using Python, LangChain, FAISS and retrieval-augmented generation.
 - **Competitive programming:** [CodeChef — 4-star profile](https://www.codechef.com/users/leodavinci) · [LeetCode](https://leetcode.com/u/harisaikaranam/)
-- **Technical exploration:** [Lab notes](https://harisaikaranam.page/blog)
+- **Technical exploration:** [Portfolio](https://harisaikaranam.page/) — project write-ups and professional background.
 
 The repositories above are personal projects, prototypes and research experiments. Their individual READMEs explain what is implemented and what remains to be done.
 
@@ -111,6 +111,6 @@ The repositories above are personal projects, prototypes and research experiment
 
 **Build. Understand. Improve.**
 
-[Portfolio](https://harisaikaranam.page) · [LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [Email](mailto:harisaikaranam@gmail.com)
+[Portfolio](https://harisaikaranam.page/) · [LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [Email](mailto:harisaikaranam@gmail.com)
 
 </div>
