@@ -1,36 +1,39 @@
-# Harisai Karanam
+# Hi, I'm Harisai Karanam.
 
-**Software Engineer · Full-stack web development · Applied AI**
+**Full-stack Software Engineer · Applied AI**
 
-I work on enterprise web applications with .NET and Angular at Infosys. Outside work, I build and explore software products, backend APIs, and practical AI integrations.
+I’m a software engineer at Infosys, building enterprise web applications with .NET and Angular. In my own projects, I enjoy connecting web interfaces, backend services and machine learning to solve real problems.
 
-My focus is the intersection of reliable software engineering and applied AI: understanding the problem, building an end-to-end solution, and making it maintainable.
+**[Portfolio](https://harisaikaranam.page) · [Résumé](https://harisaikaranam.page/resume) · [LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [Email](mailto:harisaikaranam@gmail.com)**
 
-## Selected projects
+Open to remote full-stack and applied AI engineering roles.
 
-| Project | What to explore | Stack |
+## Selected work
+
+I’ve documented the scope, technologies and current limitations of these personal projects in their repositories.
+
+| Project | What it explores | Technologies |
 | --- | --- | --- |
-| [BetaBlu](https://github.com/Nameisharisai/Betablu-p1) | Early full-stack AI product prototype with separate frontend and backend | Next.js, TypeScript, FastAPI, PostgreSQL |
-| [Clarity](https://github.com/Nameisharisai/clarity) | AI-assisted coding interview practice and learning paths | React, TypeScript, Vite, LLM APIs |
-| [Payment orchestration prototype](https://github.com/Nameisharisai/juspay-backend) | API design and experiments with payment routing, services and monitoring | Haskell, Servant, Docker |
-| [ViT-MultiRAGNet](https://github.com/Nameisharisai/VIT-MultiRagNet) | Multimodal machine-learning research notebooks exploring retrieval and vision transformers | Python, Jupyter, PyTorch |
+| [**BetaBlu**](https://github.com/Nameisharisai/Betablu-p1) | AI workspace with a chat and coding interface, plus a separate API backend | Next.js · TypeScript · FastAPI |
+| [**Clarity**](https://github.com/Nameisharisai/clarity) | AI-assisted interview preparation, learning paths and practice feedback | React · TypeScript · Vite |
+| [**Payment orchestration**](https://github.com/Nameisharisai/juspay-backend) | Backend API design, payment-routing concepts and service infrastructure; test responses only | Haskell · Servant · Docker |
+| [**ViT-MultiRAGNet**](https://github.com/Nameisharisai/VIT-MultiRagNet) | Research notebooks exploring retrieval-augmented computer vision | Python · PyTorch · Jupyter |
 
-These are personal and research projects at different stages of development, not production systems.
+[Manufacturing defect prediction](https://github.com/Nameisharisai/Manufacture-defect-predictive-using-ml) — an additional machine-learning experiment using manufacturing data.
 
 ## Engineering toolkit
 
-- **Web:** Angular, TypeScript, Next.js, React
-- **Backend:** .NET, Python, FastAPI, REST APIs, SQL
+- **Web:** .NET, Angular, TypeScript, React, Next.js
+- **Backend:** Python, FastAPI, REST APIs, SQL, PostgreSQL
 - **Applied AI:** RAG, LangChain, FAISS, PyTorch
-- **Delivery:** Git, testing, Docker, Azure DevOps, CI/CD
+- **Delivery:** Git, automated testing, Docker, Azure DevOps, CI/CD
 
 ## Beyond the code
 
-- B.Tech in Computer Science and Engineering (AI)
-- Competitive programming: [CodeChef](https://www.codechef.com/users/leodavinci) · [LeetCode](https://leetcode.com/u/harisaikaranam/)
+B.Tech in Computer Science and Engineering (AI). I enjoy algorithmic problem solving and exploring machine learning systems.
 
-## Connect
+[CodeChef — 4-star profile](https://www.codechef.com/users/leodavinci) · [LeetCode](https://leetcode.com/u/harisaikaranam/) · [Technical notes](https://harisaikaranam.page/blog)
 
-[LinkedIn](https://www.linkedin.com/in/harisaikaranam/) · [Portfolio](https://harisaikaranam.page)
+---
 
-Interested in full-stack software engineering and applied AI opportunities, including remote collaboration.
+If you're working on a web product or practical AI system, [let's talk](mailto:harisaikaranam@gmail.com).
