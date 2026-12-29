@@ -24,6 +24,10 @@ Outside work, I explore how AI models, web interfaces and backend services can c
 
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
+| [**TraceGuard Lab** ↗](https://github.com/Nameisharisai/TraceGuard-Lab) | Offline AI-agent trace auditing, approval and idempotency checks, evidence reports | Python · JSONL · HTML · GitHub Actions | Tested prototype (AI-assisted) |
+| [**Agent Flight Recorder** ↗](https://github.com/Nameisharisai/agent-flight-recorder) | Baseline-versus-candidate agent replay, trace archive and release gate | Python · FastAPI · Pydantic · SQLite | Prototype |
+| [**Veyra** ↗](https://github.com/Nameisharisai/veyra) | ML programming language with automatic differentiation; [upstream by Sayan Kumar Moitra](https://github.com/moitrasayan007/veyra) | Python · NumPy | Open-source reference |
+| [**Fair AI Search** ↗](https://github.com/Nameisharisai/fair-ai-search) | Policy-driven product discovery with transparent evidence and ranking; [upstream Project FAIR](https://github.com/seogongteak-dotcom/fair-ai-search) | Python · JSON · MCP | Open-source reference |
 | [**BetaBlu** ↗](https://github.com/Nameisharisai/Betablu-p1) | AI workspace with chat, coding interfaces and separate API services | Next.js · TypeScript · FastAPI | Prototype |
 | [**Clarity** ↗](https://github.com/Nameisharisai/clarity) | Technical interview practice, structured learning and model-assisted feedback | React · TypeScript · Vite | Prototype |
 | [**Payment orchestration** ↗](https://github.com/Nameisharisai/juspay-backend) | API contracts, payment routing concepts and backend service infrastructure | Haskell · Servant · PostgreSQL · Docker | Experiment |
@@ -103,7 +107,7 @@ Research notebooks exploring retrieval and multimodal vision transformers. The r
 - **Competitive programming:** [CodeChef — 4-star profile](https://www.codechef.com/users/leodavinci) · [LeetCode](https://leetcode.com/u/harisaikaranam/)
 - **Technical exploration:** [Portfolio](https://harisaikaranam.page/) — project write-ups and professional background.
 
-The repositories above are personal projects, prototypes and research experiments. Their individual READMEs explain what is implemented and what remains to be done.
+The repositories above include personal prototypes, research experiments and explicitly credited open-source references. Their individual READMEs explain what is implemented and what remains to be done.
 
 ---
 
